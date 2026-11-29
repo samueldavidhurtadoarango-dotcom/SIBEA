@@ -11,7 +11,7 @@ del SENA, Centro Textil y de Gestión Industrial. Proyecto formativo ADSO, ficha
   las postulaciones y descarga la información en Excel. (El registro de pagos es la fase 2.)
 - **Base de datos:** 23 tablas, 55 triggers y 5 procedimientos que protegen las reglas del negocio
   (roles, bloqueo de cuenta tras 3 intentos fallidos, auditoría de cambios).
-- **Calidad:** 542 pruebas automáticas (PHPUnit) y análisis estático con PHPStan.
+- **Calidad:** más de 500 pruebas automáticas (PHPUnit) y análisis estático con PHPStan.
 - **Pantallas:** catálogo en [`documentacion/entregables/Pantallas_SIBEA.pdf`](documentacion/entregables/Pantallas_SIBEA.pdf).
 - **Autor:** Samuel David Hurtado Arango, líder técnico del equipo.
 
