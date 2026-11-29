@@ -3,6 +3,18 @@
 Aplicación web para gestionar los beneficios (alimentación, plan de datos, cívica) de los aprendices
 del SENA, Centro Textil y de Gestión Industrial. Proyecto formativo ADSO, ficha 3425429.
 
+## En resumen
+
+- **Tecnologías:** PHP 8.2 (MVC por capas, sin framework), MySQL / MariaDB, Bootstrap, Composer.
+- **Qué hace:** el aprendiz se postula a las convocatorias de beneficios, sube sus documentos y
+  sigue su proceso; el administrador crea las convocatorias, carga los usuarios desde Excel, revisa
+  las postulaciones y descarga la información en Excel. (El registro de pagos es la fase 2.)
+- **Base de datos:** 23 tablas, 55 triggers y 5 procedimientos que protegen las reglas del negocio
+  (roles, bloqueo de cuenta tras 3 intentos fallidos, auditoría de cambios).
+- **Calidad:** más de 500 pruebas automáticas (PHPUnit) y análisis estático con PHPStan.
+- **Pantallas:** catálogo en [`documentacion/entregables/Pantallas_SIBEA.pdf`](documentacion/entregables/Pantallas_SIBEA.pdf).
+- **Autor:** Samuel David Hurtado Arango, líder técnico del equipo.
+
 El proyecto está dividido en dos partes:
 
 ## `codigo/`: lo que hace funcionar la app (lo que se expone)
