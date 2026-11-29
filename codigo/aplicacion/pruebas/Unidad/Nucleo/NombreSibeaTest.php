@@ -86,7 +86,7 @@ final class NombreSibeaTest extends TestCase
         $raiz = dirname(__DIR__, 5);
         $frase = 'SIBEA — Sistema de Información de Beneficios y Apoyos';
 
-        $this->assertStringStartsWith('# ' . $frase, (string) file_get_contents($raiz . '/LEEME.md'));
+        $this->assertStringStartsWith('# ' . $frase, (string) file_get_contents($raiz . '/README.md'));
         $this->assertStringStartsWith('# ' . $frase, (string) file_get_contents($raiz . '/codigo/aplicacion/LEEME.md'));
         $this->assertMatchesRegularExpression('#/\*\*\R \* ' . $frase . '#u', (string) file_get_contents($raiz . '/codigo/aplicacion/public/index.php'));
     }
